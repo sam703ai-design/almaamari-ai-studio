@@ -1,0 +1,81 @@
+{
+  "project": "ALMAAMARI AI STUDIO",
+  "updated_at": "2026-12-23T03:49:00+03:00",
+  "phase_completed": 1,
+  "phase_next": 1,
+  "lovable": {
+    "workspace_id": "c90c4fdab42842ba98b6",
+    "plan": "free",
+    "projects": 1,
+    "project_id": "905a1303-dfff-44f0-a127-869c400ec09c",
+    "build_credits": "5/day, cap 30/month, reset 00:00 UTC, monthly cap resets 1st 00:00 UTC",
+    "monthly_grants": {
+      "cloud": 20,
+      "ai": 4,
+      "connectors": 1
+    },
+    "write_scope_granted": true,
+    "project_name": "المعمري | ALMAAMARI AI STUDIO",
+    "editor_url": "https://lovable.dev/projects/905a1303-dfff-44f0-a127-869c400ec09c",
+    "preview_url": "https://id-preview--905a1303-dfff-44f0-a127-869c400ec09c.lovable.app",
+    "initial_message_id": "umsg_01mafyp25nfv98trd16nvk74m2",
+    "initial_build_status": "completed_out_of_credits",
+    "create_scope_granted": true,
+    "initial_build_last_checked_at": "2026-12-23T03:10:30+03:00",
+    "initial_build_monitoring": "Outer status stayed running, but inner response completed with completion_reason=out_of_credits (last edit 2026-12-22T22:55:39Z). Built: DB 17 tables+RLS+cost gate, private storage, Lovable Auth, identity/RTL/PWA, welcome/dashboard/library/asset/providers pages, unwired image/video/music engines. Build broken: TS error in src/components/app-shell.tsx. Nothing visually tested.",
+    "initial_build_response_status": "completed",
+    "initial_build_completion_reason": "out_of_credits",
+    "database_enabled": true,
+    "continuation_message_id": "umsg_01mag3w9sgfmwrrmgqe2gm2tb6",
+    "continuation_status": "accepted",
+    "continuation_sent_at": "2026-12-23T03:12:42+03:00",
+    "continuation_prompt": "docs/LOVABLE_CONTINUATION_2026-12-23_AR.md"
+  },
+  "github": {
+    "account": "sam703ai-design",
+    "repo": "almaamari-ai-studio",
+    "branch": "main",
+    "docs_pushed": true,
+    "lovable_git_sync": "NEEDS_OWNER_ACTION in Lovable UI"
+  },
+  "blockers": [
+    "WAIT: continuation message umsg_01mag3w9sgfmwrrmgqe2gm2tb6 accepted 2026-12-23; do not resend it or send another Lovable message before checking its result; if daily credits exhaust, wait for next 00:00 UTC reset"
+  ],
+  "next_task": "After 2026-12-24 00:00 UTC only: send docs/LOVABLE_CONTINUATION_2026-12-24_AR.md once as a single Lovable message, then check its full inner result before any further message.",
+  "providers_verified_free": [
+    "pollinations-classic-image",
+    "pollinations-classic-text",
+    "local-video-canvas-mediarecorder",
+    "local-music-webaudio",
+    "ai-horde-anonymous-image-text"
+  ],
+  "providers_disabled": [
+    "elevenlabs-music-api:PAID",
+    "replicate:PAID",
+    "runway:PAID",
+    "gemini-omni-video:PAID",
+    "huggingface-inference:PAID",
+    "lovable-ai-gateway:UNKNOWN_COST_DEFAULT_OFF"
+  ],
+  "cost_policy": {
+    "allow_paid": false,
+    "allow_unknown_cost": false,
+    "auto_top_up": false,
+    "auto_upgrade": false
+  },
+  "test_jobs": {
+    "ai_horde_image_job": "61d41f1a-a9cc-489e-ae5c-e738de1dc3ef",
+    "ai_horde_status": "done",
+    "ai_horde_finished": 1,
+    "ai_horde_faulted": false,
+    "note": "verified complete 2026-12-23; do not resubmit"
+  },
+  "lovable_project_id": "905a1303-dfff-44f0-a127-869c400ec09c",
+  "last_message": {
+    "id": "umsg_01mag3w9sgfmwrrmgqe2gm2tb6",
+    "inner_status": "completed",
+    "completion_reason": "out_of_credits"
+  },
+  "build_state": "broken: one TS error src/components/app-shell.tsx line 21; image studio wired; video/music engines unwired; nothing browser-tested",
+  "credits": "daily exhausted 2026-12-23 UTC; next reset 2026-12-24T00:00Z (03:00 Asia/Aden); monthly cap 30"
+}
